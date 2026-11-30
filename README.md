@@ -16,6 +16,7 @@
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:tock/tock&amp;type=pullrequests"><img src="cards/tock_tock.svg" alt="tock/tock" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:wolfSSL/wolfTPM&amp;type=pullrequests"><img src="cards/wolfSSL_wolfTPM.svg" alt="wolfSSL/wolfTPM" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:wolfSSL/wolfssl&amp;type=pullrequests"><img src="cards/wolfSSL_wolfssl.svg" alt="wolfSSL/wolfssl" width="500"></a><br>
+<a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:FiloSottile/age&amp;type=pullrequests"><img src="cards/FiloSottile_age.svg" alt="FiloSottile/age" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:apple/swift-nio-http3&amp;type=pullrequests"><img src="cards/apple_swift-nio-http3.svg" alt="apple/swift-nio-http3" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:bitwarden/sdk-internal&amp;type=pullrequests"><img src="cards/bitwarden_sdk-internal.svg" alt="bitwarden/sdk-internal" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:canonical/ubuntu-security-documentation&amp;type=pullrequests"><img src="cards/canonical_ubuntu-security-documentation.svg" alt="canonical/ubuntu-security-documentation" width="500"></a><br>

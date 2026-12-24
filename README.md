@@ -12,10 +12,10 @@
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:LoupVaillant/Monocypher&amp;type=pullrequests"><img src="cards/LoupVaillant_Monocypher.svg" alt="LoupVaillant/Monocypher" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:apple/swift-homomorphic-encryption&amp;type=pullrequests"><img src="cards/apple_swift-homomorphic-encryption.svg" alt="apple/swift-homomorphic-encryption" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:apple/swift-crypto&amp;type=pullrequests"><img src="cards/apple_swift-crypto.svg" alt="apple/swift-crypto" width="500"></a><br>
+<a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:apple/swift-http-structured-headers&amp;type=pullrequests"><img src="cards/apple_swift-http-structured-headers.svg" alt="apple/swift-http-structured-headers" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:apple/swift-network-evolution&amp;type=pullrequests"><img src="cards/apple_swift-network-evolution.svg" alt="apple/swift-network-evolution" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:tock/tock&amp;type=pullrequests"><img src="cards/tock_tock.svg" alt="tock/tock" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:wolfSSL/wolfTPM&amp;type=pullrequests"><img src="cards/wolfSSL_wolfTPM.svg" alt="wolfSSL/wolfTPM" width="500"></a><br>
-<a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:apple/swift-http-structured-headers&amp;type=pullrequests"><img src="cards/apple_swift-http-structured-headers.svg" alt="apple/swift-http-structured-headers" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:wolfSSL/wolfssl&amp;type=pullrequests"><img src="cards/wolfSSL_wolfssl.svg" alt="wolfSSL/wolfssl" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:FiloSottile/age&amp;type=pullrequests"><img src="cards/FiloSottile_age.svg" alt="FiloSottile/age" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:apple/swift-asn1&amp;type=pullrequests"><img src="cards/apple_swift-asn1.svg" alt="apple/swift-asn1" width="500"></a><br>

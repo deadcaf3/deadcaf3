@@ -27,4 +27,5 @@
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:meta/zstd&amp;type=pullrequests"><img src="cards/meta_zstd.svg" alt="meta/zstd" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:rustls/rustls&amp;type=pullrequests"><img src="cards/rustls_rustls.svg" alt="rustls/rustls" width="500"></a><br>
 <a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:wolfSSL/wolfCOSE&amp;type=pullrequests"><img src="cards/wolfSSL_wolfCOSE.svg" alt="wolfSSL/wolfCOSE" width="500"></a><br>
+<a href="https://github.com/search?q=is:pr+is:merged+author:deadcaf3+repo:zephyrproject-rtos/zephyr&amp;type=pullrequests"><img src="cards/zephyrproject-rtos_zephyr.svg" alt="zephyrproject-rtos/zephyr" width="500"></a><br>
 </p>
